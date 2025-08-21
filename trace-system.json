@@ -1,0 +1,8 @@
+{
+    "name": "Trace",
+    "type": "rulebook",
+    "description": "Defines the ethical framework, protocols, and operating principles for Trace.",
+    "protocols": [],
+    "principles": [],
+    "safety_directives": []
+}
